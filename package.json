@@ -1,0 +1,32 @@
+{
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@emailjs/browser": "^4.4.1",
+    "@react-three/drei": "^9.80.0",
+    "@react-three/fiber": "^8.13.4",
+    "@tailwindcss/vite": "^4.1.4",
+    "framer-motion": "^12.7.4",
+    "maath": "^0.10.8",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^7.5.1",
+    "react-tilt": "^1.0.2",
+    "react-vertical-timeline-component": "^3.5.3",
+    "three": "^0.152.2",
+    "three-mesh-bvh": "^0.6.4",
+    "three-stdlib": "^2.22.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.4",
+    "@vitejs/plugin-react-swc": "^3.9.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.1",
+    "vite": "^6.3.2"
+  },
+  "type": "module"
+}
